@@ -12,6 +12,7 @@ It demonstrates API integration, input validation, logging, and structured code 
 * CLI-based input using argparse
 * Input validation with error handling
 * Logging of API requests, responses, and errors
+* Modular code structure (client, orders, validators, CLI)
 
 ## 🛠️ Tech Stack
 
@@ -71,3 +72,4 @@ trading.log
 ## 👩‍💻 Author
 
 **Sukanya Rao**
+
